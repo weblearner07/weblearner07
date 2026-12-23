@@ -1,8 +1,8 @@
 # Hi 👋, I’m Prashant Pukale
 
-**Aspiring Data Engineer · Python · SQL · Azure**
+** Data Engineer · Python · SQL · Azure**
 
-I work in technical support at TCS, where I troubleshoot incidents, read logs and write scripts. I’m now building my skills in data engineering on Azure. Based in Pune, India.
+I’m building my skills in data engineering on Azure, with experience at TCS analysing logs, investigating data patterns in recurring incidents and writing scripts. AZ-900 certified and based in Pune, India.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://linkedin.com/in/prashantpukale09)
 
